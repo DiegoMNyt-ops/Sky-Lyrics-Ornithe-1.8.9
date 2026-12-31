@@ -1,0 +1,30 @@
+plugins {
+    id 'fabric-loom' version '1.18-SNAPSHOT'
+    id 'ploceus' version '1.18-SNAPSHOT'
+}
+
+base { archivesName = 'sky-lyrics-ornithe' }
+version = '2.5.0+mc1.8.9'
+
+dependencies {
+    minecraft 'com.mojang:minecraft:1.8.9'
+    modImplementation 'net.fabricmc:fabric-loader:0.19.5'
+    mappings ploceus.featherMappings('2')
+    ploceus.dependOsl('0.21.0')
+    implementation files('libs/sky-lyrics-core.jar')
+}
+
+processResources {
+    inputs.property 'version', version
+    filesMatching('fabric.mod.json') { expand 'version': version }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 8
+}
+
+jar {
+    from(zipTree('libs/sky-lyrics-core.jar')) { exclude 'META-INF/**' }
+    from 'LICENSE'
+}

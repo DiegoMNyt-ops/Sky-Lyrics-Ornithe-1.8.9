@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "spotifylyrics",
+  "version": "${version}",
+  "name": "Sky Lyrics",
+  "description": "Synced lyrics of the song playing in the Spotify desktop app. Settings with key O or /lyrics. Windows only. Not affiliated with Spotify. Unofficial Ornithe port.",
+  "authors": ["Kjell"],
+  "license": "MIT",
+  "icon": "assets/spotifylyrics/icon.png",
+  "environment": "client",
+  "mixins": ["spotifylyrics.mixins.json"],
+  "depends": { "fabricloader": ">=0.17.3", "minecraft": "1.8.9", "osl-resource-loader": "*" }
+}

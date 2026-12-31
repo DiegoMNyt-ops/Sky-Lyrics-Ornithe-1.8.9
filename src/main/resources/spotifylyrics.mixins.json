@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.kjell.spotifylyrics.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "client": ["MinecraftMixin", "GameGuiMixin", "ChatMixin", "GameOptionsMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
