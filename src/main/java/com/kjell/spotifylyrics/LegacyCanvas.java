@@ -25,12 +25,12 @@ public final class LegacyCanvas implements Canvas {
 
    @Override
    public int width() {
-      return this.res.getScaledWidth();
+      return this.res.getWidth();
    }
 
    @Override
    public int height() {
-      return this.res.getScaledHeight();
+      return this.res.getHeight();
    }
 
    @Override
